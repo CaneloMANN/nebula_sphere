@@ -1,0 +1,389 @@
+* {font-family: "Josefin Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;}
+
+.menu {/*estilo del menu*/
+    padding: 10px;
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    padding-top: 40px;
+    padding-right: 200px;
+}
+
+.contacto {
+    padding-right: 200px;/*espacio de lña derecha del menu*/
+}
+
+.header {
+    background-color: orangered;/*color de fondo*/
+}
+
+.menu ul{/*estilop del menu*/
+    list-style: none;
+    padding: 0px;
+    margin: 0;
+    display: flex;
+    gap: 50px;
+}
+
+.menu ul li a {/*estilo del menu*/
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+.menu ul li a:hover {/*menu al cursor arriba*/
+    color: purple;
+}
+
+.img_compañia {/*img compañia*/
+    width: 80px;
+    border-radius: 30px;
+}
+
+.img_texto {/*contenedor de la imagen dy del texto*/
+    padding-top:6px;
+    padding-left: 200px;
+    align-items: center;
+    display: flex;
+}
+
+.texto_compañia {/*texto de la imageb*/
+    padding-left: 20px;
+    font-size: 20px;
+    color: white;
+}
+
+
+.acerca_nosotros {/*titulo de acerca de nosotros*/
+    text-align: center;
+    padding-top: 20px;
+}
+
+.quienes_somos {/*texto de quienes somos*/
+    margin: auto;
+    text-align: center;
+    max-width: 80%;
+    padding-bottom: 20px;
+}
+
+.noticias {
+    /* Título de Noticias */
+    padding-top: 20px;
+    text-align: center;
+    color: white;
+    font-size: 24px; /* Ajuste de tamaño */
+    margin-bottom: 20px; /* Separación con el contenido */
+}
+
+.contenido_noticias {
+    /* Fondo del contenedor de noticias */
+    background-color: orangered;
+    padding: 20px; /* Espaciado interno */
+    padding-bottom: 0;
+}
+
+.div_noticias {
+    /* Contenedor de noticias */
+    display: flex;
+    gap: 20px; /* Espacio entre imagen y contenido */
+    align-items: flex-start; /* Alineación vertical superior */
+    height: 30%;
+}
+
+.img_juego {
+    /* Imagen del juego */
+    width: 20%; /* Ancho fijo */
+    height: auto; /* Mantener proporciones */
+    border-radius: 10%; /* Bordes redondeados */
+    margin-left: 20px; /* Separación del borde izquierdo */
+    margin-bottom: 20px; /* Espacio inferior */
+}
+
+.div_noticias > div {
+    /* Contenedor de los textos a la derecha */
+    display: flex;
+    flex-direction: column; /* Alineación vertical */
+    justify-content: flex-start; /* Alineación al inicio */
+}
+
+.titulo_juego {
+    /* Título del juego */
+    color: white;
+    font-size: 20px; /* Tamaño del texto */
+    font-weight: bold; /* Negrita */
+    margin-bottom: 10px; /* Espaciado inferior */
+}
+
+.descripcion {
+    /* Descripción del juego */
+    color: white;
+    font-size: 14px; /* Tamaño del texto */
+    line-height: 1.6; /* Mejora la legibilidad */
+    margin-bottom: 15px; /* Espaciado inferior */
+}
+
+.texto_beta,
+.texto_final {
+    /* Textos beta y final */
+    color: white;
+    font-size: 13px; /* Tamaño del texto */
+    font-weight: bold; /* Negrita */
+    margin-bottom: 5px; /* Espaciado inferior */
+}
+
+.texto_final {
+    padding-bottom: 50px;
+}
+
+.beta_link {
+    color: white;
+}
+
+.pc_link, .movil_link {
+    color: rgb(17, 0, 255);
+}
+
+.movil_link {
+    padding-bottom: 20px;
+}
+
+/* Ajustes responsive para pantallas pequeñas */
+@media (max-width: 768px) {
+    .div_noticias {
+        flex-direction: column; /* Cambia a una columna en pantallas pequeñas */
+        align-items: center; /* Centrar contenido horizontalmente */
+        text-align: center; /* Centrar texto */
+    }
+
+    .img_juego {
+        margin: 0 0 15px 0; /* Quitar márgenes laterales, añadir espacio inferior */
+        width: 100px; /* Reducir tamaño de la imagen */
+    }
+
+    .div_noticias > div {
+        align-items: center; /* Centrar textos */
+    }
+
+    .beta_link {
+        color: white;
+    }
+    
+    .pc_link, .movil_link {
+        color: rgb(17, 0, 255);
+    }
+    
+    .movil_link {
+        padding-bottom: 20px;
+    }
+}
+
+
+.contacto_derecha{/*espacio del menu por la derecha*/
+    padding-right: 200px;
+}
+.footer {
+    background-color: rgb(0, 0, 0);
+    margin-top: 0; /* Quita margen superior */
+    padding: 10px 20px; /* Ajusta el espaciado interno */
+    color: white;
+}
+
+.copy {/*texto del copy*/
+    text-align: center;
+    padding-top: 20px;
+}
+
+.Youtube_texto_imagen {/*texto e imagen de youtube*/
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.contacto_nebula {/*contacto de tyexto*/
+    text-align: center;
+}
+
+.youtube_img {/*imagen de youtube*/
+    width: 80px;
+}
+
+.mensaje {/*mensaje al ultimo de la pagina*/
+    text-align: center;
+    padding-bottom: 20px;
+}
+
+/* Botón del menú en dispositivos móviles */
+.menu-btn {
+    display: none;
+    background-color: black;
+    color: white;
+    border: none;
+    font-size: 24px;
+    padding: 10px;
+    cursor: pointer;
+}
+
+/* Ajustes generales para móviles */
+@media (max-width: 768px) {
+    /* Ajustes del menú */
+    .menu {
+        padding-top: 10px;
+        padding-right: 10px;
+        padding-bottom: 20px;
+    }
+
+    .menu ul {
+        flex-direction: column; /* Menú en columna */
+        gap: 15px; /* Espaciado entre los elementos */
+        align-items: center;
+    }
+
+    .contacto {
+        padding-right: 0; /* Quitar espacio lateral */
+    }
+
+    /* Botón del menú en dispositivos móviles */
+    .menu-btn {
+        display: block; /* Mostrar botón */
+        position: absolute;
+        top: 10px;
+        right: 10px;
+    }
+
+    .menu ul {
+        display: none; /* Ocultar menú por defecto */
+    }
+
+    .menu ul.active {
+        display: flex; /* Mostrar menú al activarlo */
+    }
+
+    /* Ajustes del header */
+    .img_texto {
+        padding: 10px;
+        flex-direction: column; /* Colocar logo y texto en columna */
+        align-items: center;
+        text-align: center;
+    }
+
+    .img_compañia {
+        width: 60px; /* Reducir tamaño del logo */
+    }
+
+    .texto_compañia {
+        font-size: 18px; /* Ajustar tamaño del texto */
+    }
+
+    /* Ajustes de la sección "Acerca de Nosotros" */
+    .quienes_somos {
+        max-width: 90%; /* Reducir ancho */
+        font-size: 14px; /* Ajustar tamaño del texto */
+    }
+
+    /* Ajustes de la sección "Noticias" */
+    .div_noticias {
+        flex-direction: column; /* Cambiar a columna */
+        align-items: center; /* Centrar contenido */
+        text-align: center; /* Centrar texto */
+    }
+
+    .img_juego {
+        width: 80%; /* Ajustar tamaño de la imagen */
+        margin-bottom: 15px; /* Espaciado inferior */
+    }
+
+    .div_noticias > div {
+        align-items: center; /* Centrar textos */
+    }
+
+    .titulo_juego {
+        font-size: 18px; /* Reducir tamaño del título */
+    }
+
+    .descripcion {
+        font-size: 14px; /* Reducir tamaño del texto */
+    }
+
+    .texto_beta,
+    .texto_final {
+        font-size: 12px; /* Reducir tamaño del texto */
+    }
+
+    /* Ajustes del footer */
+    .footer {
+        padding: 20px; /* Espaciado interno */
+    }
+
+    .youtube_img {
+        width: 50px; /* Reducir tamaño de la imagen */
+    }
+
+    .Youtube_texto_imagen {
+        flex-direction: column; /* Cambiar a columna */
+        align-items: center;
+        gap: 10px; /* Reducir espacio entre imagen y texto */
+    }
+
+    .contacto_nebula,
+    .mensaje {
+        font-size: 14px; /* Reducir tamaño del texto */
+    }
+}
+
+/* Ajustes específicos para móviles */
+@media (max-width: 768px) {
+    /* Contenedor del logo y nombre de la empresa */
+    .img_texto {
+        flex-direction: column; /* Coloca logo y nombre en columna en móviles */
+        align-items: center; /* Centra ambos elementos */
+        text-align: center; /* Centra el texto */
+    }
+
+
+    /* Ajuste para el logo */
+    .img_compañia {
+        width: 80px; /* Ajusta el tamaño del logo solo en móvil */
+        border-radius: 30px; /* Mantiene el borde redondeado */
+    }
+
+    /* Ajuste para el texto debajo del logo */
+    .texto_compañia {
+        font-size: 18px; /* Ajusta el tamaño del texto solo en móvil */
+        padding-right: 20px;
+    }
+
+    /* Ajustes del menú */
+    .menu {
+        position: static; /* Para que el menú se ubique correctamente */
+
+        padding: 0; /* Elimina el padding superior */
+        text-align: center; /* Centra los enlaces del menú */
+    }
+
+    .menu ul {
+        display: flex;
+        flex-direction: column; /* Coloca los elementos del menú en columna */
+        align-items: center; /* Centra los enlaces */
+        gap: 15px; /* Espacio entre los elementos */
+        padding-left: 0; /* Elimina el padding izquierdo */
+    }
+
+    .menu ul li {
+        display: block; /* Hace que cada enlace se muestre como bloque */
+    }
+
+    /* Ajuste para los enlaces del menú */
+    .menu ul li a {
+        color: white;
+        font-weight: bold;
+        text-decoration: none;
+        font-size: 18px; /* Ajuste de tamaño de fuente */
+    }
+
+    .menu ul li a:hover {
+        color: purple;
+    }
+}
